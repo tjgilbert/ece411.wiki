@@ -7,9 +7,9 @@
 
 
 
-# Objectives
+## Objectives
 Construct a device to transmit energy inductively to a receiver and charge a battery.
-## Must not be excessively gimmicky...  
+Must not be excessively gimmicky...  
 
 
 # Requirements
