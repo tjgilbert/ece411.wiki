@@ -7,6 +7,10 @@
 
 
 
-# header 1
-## header 2
+# Objectives
+Construct a device to transmit energy inductively to a receiver and charge a battery.
+## Must not be excessively gimmicky...  
+
+
+# Requirements
 ### header 3
