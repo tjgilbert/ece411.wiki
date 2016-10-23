@@ -11,6 +11,6 @@
 Construct a device to transmit energy inductively to a receiver and charge a battery.
 Must not be excessively gimmicky...  
 
+[Requirements](https://github.com/tjgilbert/ece411/wiki/Requirements)
 
-# Requirements
 ### header 3
