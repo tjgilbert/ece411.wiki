@@ -10,8 +10,6 @@ _Fall 2016_
 
 <a title="By Chetvorno (Own work) [CC0], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File%3AWireless_power_system_-_inductive_coupling.svg"><img width="512" alt="Wireless power system - inductive coupling" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Wireless_power_system_-_inductive_coupling.svg/512px-Wireless_power_system_-_inductive_coupling.svg.png"/></a>
 
-## Objectives
-Construct a device to transmit energy inductively to a receiver and charge a battery.
-Must not be excessively gimmicky...  
+**Project Goal:** To create a device that will allow the user to wirelessly charge the battery of a handheld device. ie. cellphone.
 
-[Requirements](https://github.com/tjgilbert/ece411/wiki/Requirements)
+**Motivation:** While this technology is already commercially available and several wireless charging standards exist (Qi, Rezence), the purpose of this project is to explore the feasibility of integrating wireless charging technology into consumer electronics.
