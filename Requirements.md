@@ -1,5 +1,3 @@
-## Requirements
-
 **Must:**
 * Wirelessly charge a USB device
 * Turn on transmitter when device to be charged is placed in range
