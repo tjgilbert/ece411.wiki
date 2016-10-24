@@ -17,12 +17,11 @@ The purpose of the requirements document is to outline the direction of this pro
 
 **Performance Requirements:**
 
-| Ref # | Requirement                                    | Weight |
-|-------|------------------------------------------------|--------|
-| 2.1   | Provide USB spec power (4.40-5.25V, 500mA)     | Should |
-| 2.2   | Can fit charging unit into a backpack          | Should |
-| 2.3   | Receiver is smaller or equal to 142mm x 72.5mm | Should |
-| 2.4   | Charging unit is powered from 12VDC            | Should |
+| Ref # | Requirement                                    | Weight | Justification|
+|-------|------------------------------------------------|--------|--------------|
+| 2.1   | Provide USB spec power (4.40-5.25V, 500mA)     | Should | Meeting this spec would guarantee it would work on most mobile devices| 
+| 2.2   | Can fit charging unit into a backpack (300mm x 300mm x 150mm) | Should | Meeting these dimensions would qualify the charging unit as portable
+| 2.3   | Receiver is smaller or equal to 138mm x 67mm | Should | This is the dimension of the Iphone 7, meeting this footprint would make it compatible with more devices.|
 
 **Economic Requirements:**
 
@@ -56,18 +55,17 @@ The purpose of the requirements document is to outline the direction of this pro
 
 **Environmental Requirements:**  
 
-| Ref # | Requirement                       | Weight |
-|-------|-----------------------------------|--------|
-| 7.1   | Charging unit compliant with IP22 | Should |
+| Ref # | Requirement                       | Weight | Justification                                                                                                                             |
+|-------|-----------------------------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------|
+| 7.1   | Charging unit compliant with IP22 | Should | Users may spill liquids on the base unit, but as most mobile devices are not water resistant the receive units will not carry this rating |
 
 **Usablity Requirements:**
 
-| Ref # | Requirement                                                          | Weight |
-|-------|----------------------------------------------------------------------|--------|
-| 8.1   | Orientation/location for device placement on charging unit is marked | Should |
-| 8.2   | User able set up within 5 minutes without user manual                | Should |
-| 8.3   | Base station will indicate when device is coupled/charging           | Should |
-| 8.4   | Base station will indicate when device is done charging              | May    |
+| Ref # | Requirement                                                                | Weight | Justification                                                                                                 |
+|-------|----------------------------------------------------------------------------|--------|---------------------------------------------------------------------------------------------------------------|
+| 8.1   | Orientation/location for device placement on charging unit is marked       | Should | Marking the location for optimal charging will reduce the time to full charge                                 |
+| 8.2   | User able set up within 5 minutes without user manual by a college student | Should | This is a metric to decide if the device is user friendly                                                     |
+| 8.3   | Base station will indicate when device is coupled/charging                 | Should | User feedback will increase confidence that the product is operating correctly                                |
+| 8.4   | Base station will indicate when device is done charging                    | May    | Further user feedback on charge state would would be a more obvious indication than having to check the phone |
 
-**Power Requirements:**
 
