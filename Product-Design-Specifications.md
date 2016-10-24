@@ -1,5 +1,5 @@
 **Purpose:**
-The purpose of the requirements document is to outline the direction of this project within the requirements of the ECE411 practicum. The further purpose of this document is to identify and define what this project is and what it is not. This document also aims to enumerate what requirements the project needs to meet in order to be successful. All of the requirements weighted _Must_ need to be satisfied in order to qualify as a minimum viable product. Requirements weighted _Should_ specify desired features, but are not necessary for the products minimum function.
+The purpose of the requirements document is to outline the direction of this project within the requirements of the ECE411 practicum. All of the requirements weighted _Must_ need to be satisfied in order to qualify as a minimum viable product. Requirements weighted _Should_ specify desired features, but are not necessary for the products minimum function.
 
 **Scope:** 
 
