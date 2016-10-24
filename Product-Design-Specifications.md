@@ -1,6 +1,7 @@
 **Purpose:**
+The purpose of the requirements document is to 
 
-Functional Requirements:
+**Functional Requirements:**
 
 | Ref # | Requirement                                                      | Weight | Justification      |
 |-------|------------------------------------------------------------------|--------|--------------------|
@@ -11,7 +12,7 @@ Functional Requirements:
 | 1.5   | Turn off transmitter when device is removed                      | Should |                    |
 | 1.6   | Indicate when charging is done                                   | May    |                    |
 
-Performance Requirements:
+**Performance Requirements:**
 
 | Ref # | Requirement                                    | Weight |
 |-------|------------------------------------------------|--------|
@@ -34,6 +35,15 @@ Performance Requirements:
 | 4.1   | Shut off if base draws excessive current (current rating of Tx coil wire) | Must   |
 |       |                                                                           |        |
 
+**Power Requirements:**
+
+| Ref # | Requirement                                     | Weight | Justification                                                                                                 |
+|-------|-------------------------------------------------|--------|---------------------------------------------------------------------------------------------------------------|
+| 5.1   | Charging unit will be powered by a 12VDC supply | Should | 12V wall chargers are readily available online and if ran off 12V, product can be adapted for automotive use  |
+| 5.2   | Charging unit will draw no more than 2A         | Should | Readily available 12V wall power supplies >2A cost ~$10. This will effect our ability to meet requirement 3.2 |
+
+
+
 **Legal Requirements:**
 
 | Ref # | Requirement                                                                                   | Weight |
@@ -55,3 +65,6 @@ Performance Requirements:
 | 8.2   | User able set up within 5 minutes without user manual                | Should |
 | 8.3   | Base station will indicate when device is coupled/charging           | Should |
 | 8.4   | Base station will indicate when device is done charging              | May    |
+
+**Power Requirements:**
+
