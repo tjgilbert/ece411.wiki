@@ -25,10 +25,10 @@ The purpose of the requirements document is to outline the direction of this pro
 
 **Economic Requirements:**
 
-| Ref # | Requirement                                               | Weight |
-|-------|-----------------------------------------------------------|--------|
-| 3.1   | Prototypes not to exceed $75 each                         | Should |
-| 3.2   | Product components not to exceed $20 ea for quantity 1000 | Should |
+| Ref # | Requirement                                               | Weight | Justification                                                                                                 |
+|-------|-----------------------------------------------------------|--------|---------------------------------------------------------------------------------------------------------------|
+| 3.1   | Prototypes not to exceed $75 each                         | Should | We are not made of money                                                                                      |
+| 3.2   | Product components not to exceed $20 ea for quantity 1000 | Should | We are not paying our engineers, or technicians, If we sell the product for $20+S&H we _might_ turn a profit  |
 
 **Health and Safety Requirements:**  
 
