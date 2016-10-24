@@ -12,4 +12,4 @@ _Fall 2016_
 
 **Project Goal:** To create a device that will allow the user to wirelessly charge the battery of a handheld device. ie. cellphone.
 
-**Motivation:** While this technology is already commercially available and several wireless charging standards exist (Qi, Rezence), the purpose of this project is to explore the feasibility of integrating wireless charging technology into consumer electronics.
+**Motivation:** While this technology is already commercially available and several wireless charging standards exist (Qi, Rezence), the purpose of this project is to become more familiar with wireless energy transmission and explore the feasibility of integrating wireless charging technology into consumer electronics.
