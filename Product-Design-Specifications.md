@@ -6,18 +6,17 @@ The purpose of the requirements document is to outline the direction of this pro
 
 **Functional Requirements:**
 
-| Ref # | Requirement                                                      | Weight | Justification      |
+| Ref# | Requirement                                                      | Weight | Justification      |
 |-------|------------------------------------------------------------------|--------|--------------------|
 | 1.1   | Have one or more sensors and actuators                           | Must   | Course requirement |
-| 1.2   | Have a digital or analog processor                               | Must   |                    |
-| 1.3   | Wirelessly charge a USB device                                   | Must   |                    |
-| 1.4   | Turn on transmitter when device to be charged is placed in range | Should |                    |
-| 1.5   | Turn off transmitter when device is removed                      | Should |                    |
-| 1.6   | Indicate when charging is done                                   | May    |                    |
+| 1.2   | Have a digital or analog processor                               | Must   | Course requirement |
+| 1.3   | Wirelessly charge a USB device                                   | Must   |This is the premise of the project, this is it's sole purpose|
+| 1.4   | Turn on transmitter when device to be charged is placed in range | Should | This will save energy because the product will not transmit energy if no device is present|
+| 1.5   | Turn off transmitter when device is removed                      | Should |See 1.4|
 
 **Performance Requirements:**
 
-| Ref # | Requirement                                    | Weight | Justification|
+| Ref# | Requirement                                    | Weight | Justification|
 |-------|------------------------------------------------|--------|--------------|
 | 2.1   | Provide USB spec power (4.40-5.25V, 500mA)     | Should | Meeting this spec would guarantee it would work on most mobile devices| 
 | 2.2   | Can fit charging unit into a backpack (300mm x 300mm x 150mm) | Should | Meeting these dimensions would qualify the charging unit as portable
@@ -25,21 +24,21 @@ The purpose of the requirements document is to outline the direction of this pro
 
 **Economic Requirements:**
 
-| Ref # | Requirement                                               | Weight | Justification                                                                                                 |
+| Ref# | Requirement                                               | Weight | Justification                                                                                                 |
 |-------|-----------------------------------------------------------|--------|---------------------------------------------------------------------------------------------------------------|
 | 3.1   | Prototypes not to exceed $75 each                         | Should | We are not made of money                                                                                      |
 | 3.2   | Product components not to exceed $20 ea for quantity 1000 | Should | We are not paying our engineers, or technicians, If we sell the product for $20+S&H we _might_ turn a profit  |
 
 **Health and Safety Requirements:**  
 
-| Ref # | Requirement                                                               | Weight |Justification|
+| Ref# | Requirement                                                               | Weight |Justification|
 |-------|---------------------------------------------------------------------------|--------|-------------|
 | 4.1   | Shut off if base draws excessive current (current rating of Tx coil wire) | Must   |This will serve as short circuit protection, which could lead to damage of product, and/or fire|
 | 4.2   | Shut off if the base unit overheats (exceeds 35° C)                       |Should  |35° C is the maximum operating temperature of the iPhone|
 
 **Power Requirements:**
 
-| Ref # | Requirement                                     | Weight | Justification                                                                                                 |
+| Ref# | Requirement                                     | Weight | Justification                                                                                                 |
 |-------|-------------------------------------------------|--------|---------------------------------------------------------------------------------------------------------------|
 | 5.1   | Charging unit will be powered by a 12VDC supply | Should | 12V wall chargers are readily available online and if ran off 12V, product can be adapted for automotive use  |
 | 5.2   | Charging unit will draw no more than 2A         | Should | Readily available 12V wall power supplies >2A cost ~$10. This will effect our ability to meet requirement 3.2 |
@@ -48,10 +47,10 @@ The purpose of the requirements document is to outline the direction of this pro
 
 **Legal Requirements:**
 
-| Ref # | Requirement                                                                                   | Weight |
-|-------|-----------------------------------------------------------------------------------------------|--------|
-| 6.1   | Code and hardware design will be open source or generated by us                               | Must   |
-| 6.2   | Any borrowed or modified code / designs will be credited according to the applicable liscence | Must   |
+| Ref# | Requirement                                                                   | Weight |Justification|
+|-------|---------------------------------------------------------------------------------------|--------|--|
+| 6.1   | Code and hardware design will be open source or generated by us      | Must   | To preserve our academic honesty and integrity|
+| 6.2   | Any borrowed or modified code / designs will be credited according to the applicable license | Must   | It's the right thing to do|
 
 **Environmental Requirements:**  
 
