@@ -32,10 +32,10 @@ The purpose of the requirements document is to outline the direction of this pro
 
 **Health and Safety Requirements:**  
 
-| Ref # | Requirement                                                               | Weight |
-|-------|---------------------------------------------------------------------------|--------|
-| 4.1   | Shut off if base draws excessive current (current rating of Tx coil wire) | Must   |
-|       |                                                                           |        |
+| Ref # | Requirement                                                               | Weight |Justification|
+|-------|---------------------------------------------------------------------------|--------|-------------|
+| 4.1   | Shut off if base draws excessive current (current rating of Tx coil wire) | Must   |This will serve as short circuit protection, which could lead to damage of product, and/or fire|
+| 4.2   | Shut off if the base unit overheats (exceeds 35° C)                       |Should  |35° C is the maximum operating temperature of the iPhone|
 
 **Power Requirements:**
 
