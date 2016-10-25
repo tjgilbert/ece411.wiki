@@ -1,8 +1,10 @@
+
 **Purpose:**
-The purpose of the requirements document is to outline the direction of this project within the requirements of the ECE411 practicum. All of the requirements weighted _Must_ need to be satisfied in order to qualify as a minimum viable product. Requirements weighted _Should_ specify desired features, but are not necessary for the products minimum function.
+The purpose of the requirements document is to outline the direction of this project within the requirements of the ECE411 practicum. All of the requirements weighted _Must_ need to be satisfied in order to qualify as a minimum viable product. Requirements weighted _Should_ specify desired features, but are not necessary for the products minimum function.  
 
-**Scope:** 
 
+_Full PDS document can be found_ [Here](https://github.com/tjgilbert/ece411/blob/master/Docs/Assignment%20Docs/ece411_PDS.pdf)
+***
 
 **Functional Requirements:**
 
