@@ -6,7 +6,7 @@ The purpose of the requirements document is to outline the direction of this pro
 _Full PDS document can be found_ [Here](https://github.com/tjgilbert/ece411/blob/master/Docs/Assignment%20Docs/ece411_PDS.pdf)
 ***
 
-**Functional Requirements:**
+**Functional Requirements:** (abridged)
 
 | Req# | Requirement                                                      | Weight | Justification      |
 |-------|------------------------------------------------------------------|--------|--------------------|
