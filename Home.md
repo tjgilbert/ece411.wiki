@@ -6,6 +6,7 @@ _Fall 2016_
 **Project contributors:** Kitty Dahn, Jeff Brown, Tyler Gilbert, Jann Messer
 
 **Project Focus:** Inductive Charging Platform
+
 **Project Schedule:** [WBS](https://github.com/tjgilbert/ece411/tree/master/Docs/Assignment%20Docs/Project_schedule)
 
 <a title="By Chetvorno (Own work) [CC0], via Wikimedia Commons" href="https://commons.wikimedia.org/wiki/File%3AWireless_power_system_-_inductive_coupling.svg"><img width="512" alt="Wireless power system - inductive coupling" src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b5/Wireless_power_system_-_inductive_coupling.svg/512px-Wireless_power_system_-_inductive_coupling.svg.png"/></a>
