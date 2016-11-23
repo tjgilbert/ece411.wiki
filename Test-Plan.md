@@ -13,6 +13,9 @@ Oscilloscope - _with the following specs:_
 
 **3.0 - Overview** <br />
 _3.1 - Operational Description
-_3.2 - 
-
+    This project was designed for the ECE 411 Introduction to Industry Design at Portland State University for Fall 2016.
+    The projectserves as a proof of concept for a wireless inductive charger of a USB device. The project will be tested
+    with smart phones, 2 iPhones and 2 Samsung smart phones, those belonging to the group members.  
+_3.2 - Definition of Terminology
+_3.3 - Computational Methods
 
