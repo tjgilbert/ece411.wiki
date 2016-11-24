@@ -15,13 +15,15 @@ _3.3 - Computational Methods
 **4.0 - Test Preparation and Required Equipment** <br />
 _4.1 - Test Forms_ <br />
 _4.2 - Required Equipment_   
-Oscilloscope - _with the following specs:_   
+_4.2.1 Oscilloscope - with the following specs:_   
 * At least 500 KHz Bandwidth   
 * At least +/- 10V voltage range  
 * Recommended min 100 mV/Div  
 
-4.3 Voltmeter _Recommended Feature_
+_4.2.2 Voltmeter Recommended Feature_
 * Benchtop with at least +/- 10V range   
+
+_4.2.3 Signal Generator_
 
 **5.0 Unit Tests (Subsystems)**<br />
 *Power Supply Module*    
@@ -33,6 +35,8 @@ _5.2.1 Voltage Output Test_ - Check voltage after rectifier for USB spec value _
 *Transmitter Module*      
 _5.3.1 Frequency Check_ -With Oscilloscope check PWM frequency is _200 KHz_     
 _5.3.2 Temperature of Coil Driving Transistor_ - Not to exceed Tmax value in data sheet _150 Deg. C_    
+
+
   
 
 
