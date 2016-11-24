@@ -1,4 +1,4 @@
-## HW No. 6 - Test Plan## 
+## HW No. 6 - Test Plan
 
 
 **1.0 - Introduction** <br />
