@@ -111,6 +111,11 @@ _9.5 Charging Indicating test_ Test that the indicator lights illuminate when a 
 
 ![](https://github.com/tjgilbert/ece411/blob/master/TestCaseDCoutR2.PNG)<br \>
 
+**Test Case 5.2.2**<br />
+
+![](https://github.com/tjgilbert/ece411/blob/master/TestCase522CurrentOut.PNG)<br \>
+
+
 **Test Case 5.3.1** <br \>
 
 
