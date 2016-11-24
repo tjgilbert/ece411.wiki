@@ -53,11 +53,11 @@ _4.2.2 Voltmeter Recommended Feature_
 
 
 _4.2.3 Signal Generator_
-*Must generate square wave signals at 246 KHz*
+* Must generate square wave signals at 246 KHz*
 
 
 _4.3.4 Non-Contact Thermometer_
-*Handheld Infrared Type* 
+* Handheld Infrared Type* 
 
 
 _4.3.5 Dummy Load_   
