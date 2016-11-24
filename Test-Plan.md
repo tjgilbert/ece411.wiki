@@ -10,10 +10,10 @@ Required equipment to perform the tests is listed in section 4. The tests themse
 
 
 
-**2.0 Design Documentation**
-_2.1_[ProductDesignSpecifications](https://github.com/tjgilbert/ece411/blob/master/Docs/Assignment%20Docs/ece411_PDS.pdf)       
-_2.2_[USB Power Spec - _From a Texas Instruments Application Note on USB Power_](http://www.ti.com/lit/an/slyt118/slyt118.pdf)
-_2.3_[Coil Driving MOSFET Datasheet](https://github.com/tjgilbert/ece411/blob/master/Docs/Datasheets/RFD16N05LSM.pdf)
+**2.0 Design Documentation**  
+* 2.1_[ProductDesignSpecifications](https://github.com/tjgilbert/ece411/blob/master/Docs/Assignment%20Docs/ece411_PDS.pdf)   
+* _2.2_[USB Power Spec - _From a Texas Instruments Application Note on USB Power_](http://www.ti.com/lit/an/slyt118/slyt118.pdf)
+* _2.3_[Coil Driving MOSFET Datasheet](https://github.com/tjgilbert/ece411/blob/master/Docs/Datasheets/RFD16N05LSM.pdf)
 
 
 
