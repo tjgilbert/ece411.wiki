@@ -24,8 +24,16 @@ Oscilloscope - _with the following specs:_
 * Benchtop with at least +/- 10V range   
 
 **5.0 Unit Tests (Subsystems)**<br />
-1Power Supply Unit1
-_5.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V
+*Power Supply Module*    
+_5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V     
+
+*Receiver Module*     
+_5.2.1 Voltage Output Test_ - Check voltage after rectifier for USB spec value _4.5 - 5 V_      
+
+*Transmitter Module*      
+_5.3.1 Frequency Check_ -With Oscilloscope check PWM frequency is _200 KHz_     
+_5.3.2 Temperature of Coil Driving Transistor_ - Not to exceed Tmax value in data sheet _150 Deg. C_    
+  
 
 
 
