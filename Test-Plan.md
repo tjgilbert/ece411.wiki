@@ -43,9 +43,9 @@ _3.3 - Computational Methods_
 _4.1 - Test Forms_ <br />
 _4.2 - Required Equipment_   
 * _4.2.1 Oscilloscope - with the following specs:_   
-** At least 500 KHz Bandwidth   
-** At least +/- 10V voltage range  
-** Recommended min 100 mV/Div  
+ * At least 500 KHz Bandwidth   
+ * At least +/- 10V voltage range  
+ * Recommended min 100 mV/Div  
 
 
 _4.2.2 Voltmeter Recommended Feature_
