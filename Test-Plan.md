@@ -49,7 +49,7 @@ _4.2 - Required Equipment_
 
 
 _4.2.2 Voltmeter Recommended Feature_
-* Benchtop with at least +/- 10V range   
+ * Benchtop with at least +/- 10V range   
 
 
 _4.2.3 Signal Generator_
