@@ -6,7 +6,8 @@ _1.1 Two Detailed test cases_
 **3.0 - Overview** <br />
 _3.1 - Operational Description_   
 This project was designed for the ECE 411 Introduction to Industry Design at Portland State University for Fall 2016. The project serves as a proof of concept for a wireless inductive charger of a USB device. The project will be tested with smart phones, 2 iPhones and 2 Samsung smart phones, those belonging to the group members. The main goal of the project is to transmit enough power from the primary coil to the secondary coil to rectify to USB spec power. Qualification of USB spec power will be verified by the USB device beginning to charge.
-_3.2 - Definition of Terminology_    
+_3.2 - Definition of Terminology_  
+In the test set up and predicted use of the setup the USB device is assumed to be a smart phone. USB specifications are 4.4V-5.1V  at  
 _3.3 - Computational Methods_    
 
 
