@@ -1,3 +1,6 @@
+[https://docs.google.com/a/pdx.edu/document/d/1hl84QZnclVYwEGow1xrVOVQ7X8g18DWTUDAPwVHtf9I/edit?usp=sharing](https://docs.google.com/a/pdx.edu/document/d/1hl84QZnclVYwEGow1xrVOVQ7X8g18DWTUDAPwVHtf9I/edit?usp=sharing)
+
+
 ## HW No. 6 - Test Plan## 
 
 **1.0 - Introduction** <br />
