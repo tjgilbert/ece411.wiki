@@ -1,6 +1,5 @@
-# HW No. 6 - Test Plan 
-## Jeff Brown  Kati Dahn <br\>
-## Tyler Gilbert  Jann Messer 
+![TITLE](https://github.com/tjgilbert/ece411/blob/master/HW6TitlePage.JPG)
+
 
 
 
