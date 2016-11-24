@@ -37,6 +37,7 @@ _Full PDS document can be found_ [Here](https://github.com/tjgilbert/ece411/blob
 |-------|---------------------------------------------------------------------------|--------|-------------|
 | 4.1   | Shut off if base draws excessive current (current rating of Tx coil wire) | Must   |This will serve as short circuit protection, which could lead to damage of product, and/or fire|
 | 4.2   | Shut off if the base unit overheats (exceeds 35° C)                       |Should  |35° C is the maximum operating temperature of the iPhone|
+| 4.3   | Device charger station left on for 3 hours with PWM output on without overheating | The transistors should not exceed datasheet ratings, (for example the TN0702 have max temperature ratings at 150° C), and should not raise the overall system temperature to above 35° C as mentioned in 4.2 |
 
 **Power Requirements:**
 
