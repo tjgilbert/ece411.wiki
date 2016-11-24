@@ -45,6 +45,6 @@ _5.3.3 Reed Switch - Verify MCU reads state of the reed switch_
 **7.0 Acceptance Tests**<br />
 
 
-
+** Test Case 5.2.1**<br />
 ![](https://github.com/tjgilbert/ece411/blob/master/TestCaseRxOutput.JPG)
 
