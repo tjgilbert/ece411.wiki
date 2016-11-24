@@ -33,9 +33,9 @@ _5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power 
 _5.2.1 Voltage Output Test_ - Check voltage after rectifier for USB spec value _4.5 - 5 V_      
 
 *Transmitter Module*      
-_5.3.1 Frequency Check_ -With Oscilloscope check PWM frequency is _200 KHz_     
+_5.3.1 Frequency Check_ -With Oscilloscope check PWM frequency is _246 KHz_     
 _5.3.2 Temperature of Coil Driving Transistor_ - Not to exceed Tmax value in data sheet _150 Deg. C_    
-
+_5.3.3 Reed Switch - Verify MCU reads state of the reed switch_
 
   
 
