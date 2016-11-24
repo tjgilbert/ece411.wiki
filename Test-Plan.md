@@ -2,18 +2,16 @@
 
 
 **1.0 - Introduction** <br />
-_1.0 This document provides a test plan to check compliance with the PDS document. The relevant design documentation is enumerated in section 2. A brief overview of the project is given in section 3.1 and a glossary of terms in 3.2 . <br \>
+ This document provides a test plan to check compliance with the PDS document. The relevant design documentation is enumerated in section 2. A brief overview of the project is given in section 3.1 and a glossary of terms in 3.2 . <br \>
 
 
 Required equipment to perform the tests is listed in section 4. The tests themselves are listed in the remaining sections. Unit tests for the various modules are in section 5. The unit tests are written such that the doctrine of concurrent engineering can be implemented. Two tests are given more specific test case detailing as per Homework 6 requirements.  <br \>
 
 
-
-
-**2.0 Design Documentation**
-_2.1_[ProductDesignSpecifications](https://github.com/tjgilbert/ece411/blob/master/Docs/Assignment%20Docs/ece411_PDS.pdf)       
-_2.2_[USB Power Spec - _From a Texas Instruments Application Note on USB Power_](http://www.ti.com/lit/an/slyt118/slyt118.pdf)
-_2.3_[Coil Driving MOSFET Datasheet](https://github.com/tjgilbert/ece411/blob/master/Docs/Datasheets/RFD16N05LSM.pdf)
+**2.0 Design Documentation**     
+_2.1_  [ProductDesignSpecifications](https://github.com/tjgilbert/ece411/blob/master/Docs/Assignment%20Docs/ece411_PDS.pdf)       
+_2.2_  [USB Power Spec - _From a Texas Instruments Application Note on USB Power_]          (http://www.ti.com/lit/an/slyt118/slyt118.pdf)    
+_2.3_  [Coil Driving MOSFET Datasheet](https://github.com/tjgilbert/ece411/blob/master/Docs/Datasheets/RFD16N05LSM.pdf)   
 
 
 
@@ -53,19 +51,17 @@ _4.2.1 Oscilloscope - with the following specs:_
 _4.2.2 Voltmeter Recommended Feature_
 * Benchtop with at least +/- 10V range   
 
+_4.2.3 Signal Generator_   
+* Must generate square wave signals at 246 KHz
 
-_4.2.3 Signal Generator_
-*Must generate square wave signals at 246 KHz*
+_4.3.4 Non-Contact Thermometer_   
+* Handheld Infrared Type 
 
-
-_4.3.4 Non-Contact Thermometer_
-*Handheld Infrared Type* 
-
-
-
+_4.3.5 Dummy Load_   
+* Resistor, ceramic power type. 10 Ohms 
 
 _4.4.1 - Test Preperation_     
-*Firmware to be loaded onto MCU.
+* Firmware to be loaded onto MCU.
 
 
 **5.0 Unit Tests (Subsystems)**<br />
@@ -88,7 +84,7 @@ _5.3.4 Reed Switch - Verify MCU reads state of the reed switch_
 
   
 **6.0 Integration Test**<br />
-_6.1 Receiver module pursuant with tests 5.2.1 and 5.2.2 while excited by transmitter module_
+_6.1_ Receiver module pursuant with tests 5.2.1 and 5.2.2 while excited by transmitter module
    
 
 
