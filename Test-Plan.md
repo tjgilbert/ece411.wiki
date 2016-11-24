@@ -5,7 +5,7 @@
  This document provides a test plan to check compliance with the PDS document. The relevant design documentation is enumerated in section 2. A brief overview of the project is given in section 3.1 and a glossary of terms in 3.2 . <br \>
 
 
-Required equipment to perform the tests is listed in section 4. The tests themselves are listed in the remaining sections. Unit tests for the various modules are in section 5. The unit tests are written such that the doctrine of concurrent engineering can be implemented. Two tests are given more specific test case detailing as per Homework 6 requirements.  <br \>
+Required equipment to perform the tests is listed in section 4. The tests themselves are listed in the remaining sections. Unit tests for the various modules are in section 5. The unit tests are written such that the doctrine of concurrent engineering can be implemented. Three tests are given more specific test case detailing as per Homework 6 requirements.  <br \>
 
 
 **2.0 Design Documentation**     
