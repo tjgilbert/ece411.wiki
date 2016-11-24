@@ -65,7 +65,7 @@ _4.3.5 Dummy Load_
 
 
 _4.4.1 - Test Preperation_     
-*Firmware to be loaded onto MCU.
+* Firmware to be loaded onto MCU.
 
 
 **5.0 Unit Tests (Subsystems)**<br />
