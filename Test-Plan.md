@@ -46,5 +46,5 @@ _5.3.3 Reed Switch - Verify MCU reads state of the reed switch_
 
 
 
-
+![](https://github.com/tjgilbert/ece411/blob/master/TestCaseRxOutput.JPG)
 
