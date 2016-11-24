@@ -20,5 +20,7 @@ Oscilloscope - _with the following specs:_
 * Recommended min 100 mV/Div  
 
 4.3 Voltmeter _Recommended Feature_
-* Benchtop with at least +/- 10V range
+* Benchtop with at least +/- 10V range   
 
+**5.0 Unit Tests (Subsystems)**<br />
+_5.1 Power Supply Voltage Test_
