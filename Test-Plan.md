@@ -1,6 +1,9 @@
+## HW No. 6 - Test Plan## 
+
 **1.0 - Introduction** <br />
-_1.0 This Document_   
-_1.1 Two Detailed test cases_   
+_1.0 This document provides a test plan to check compliance with the PDS document. The relevent design documentation is enumerated in section 2. A brief overview of the project is given in section 3.1 and a glossary of terms in 3.2 . <br \>
+
+Required equipment to perform the tests is listed in section 4. The tests themselves are listed in the remaining sections. Unit tests for the various modules are in section 5. The unit tests are written such that the doctrine of concurrent engineering can be implemented. Two of these tests are detailed in greater detail as per Homework 6 requirements.  <br \>
 
 
 **3.0 - Overview** <br />
@@ -19,27 +22,41 @@ _4.2.1 Oscilloscope - with the following specs:_
 * At least +/- 10V voltage range  
 * Recommended min 100 mV/Div  
 
+
+
 _4.2.2 Voltmeter Recommended Feature_
 * Benchtop with at least +/- 10V range   
 
 _4.2.3 Signal Generator_
+*Must generate square wave signals at 246 KHz*
+
+_4.3.4 Non-Contact Thermometer_
+*Handheld Infrared Type* 
+
+
+_4.4.1 - Test Preperation_     
+*Firmware to be loaded onto MCU.
 
 **5.0 Unit Tests (Subsystems)**<br />
 *Power Supply Module*    
-_5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V
-_5.1.2 5V Power Supply Test_ - Check that the voltage regulator is outputting 5V to the microcontroller
+_5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V     
+_5.1.2 5V Power Supply Test_ - Check that the voltage regulator is outputting 5V to the microcontroller    
 
 *Receiver Module*     
-_5.2.1 Voltage/Current Output Test_ - Check voltage/current after rectifier for USB spec value _4.5 - 5 V_ and 40% or greater current transfer     
+_5.2.1 Voltage Output Test_ - Check voltage after rectifier for USB spec value _4.5 - 5 V_
+_5.2.2 Current Output Test_ - Check voltage after rectifier with 10 Ohm resistive load and divide by 10 to get current.       
 
 *Transmitter Module*      
 _5.3.1 Frequency Check_ -With Oscilloscope check PWM frequency is _246 KHz_     
 _5.3.2 Temperature of Coil Driving Transistor_ - Not to exceed Tmax value in data sheet _150 Deg. C_    
-_5.3.3 Reed Switch - Verify MCU reads state of the reed switch_
+_5.3.3 Temperature of enclosure surface - Not to exceed _35 Deg. C_ as per Req. 2.5.2 in PDS
+_5.3.4 Reed Switch - Verify MCU reads state of the reed switch_
 
   
 **6.0 Integration Test**<br />
-_6.0.1 Power transfer test_ Test that the receiver will output USB spec power as driven from the transmitter coil into a 10Ω resistive load.
+_6.1 Receiver module persuant with tests 5.2.1 and 5.2.2 while excited by transmitter module_
+
+_6.0.1 Power transfer test_ Test that the receiver will output USB spec power as driven from the transmitter coil into a 10O resistive load._      
 
 
 **7.0 Acceptance Tests**<br />
