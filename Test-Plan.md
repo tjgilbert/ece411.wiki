@@ -59,11 +59,11 @@ _4.2.3 Signal Generator_
 * Must generate square wave signals at 246 KHz*
 
 
-_4.3.4 Non-Contact Thermometer_
+_4.2.4 Non-Contact Thermometer_
 * Handheld Infrared Type* 
 
 
-_4.3.5 Dummy Load_   
+_4.2.5 Dummy Load_   
 * Resistor, ceramic power type. 10Ω, 10W 
 
 
