@@ -80,10 +80,10 @@ _4.4.1 - Test Preperation_
 
 
 *Transmitter Module*      
-_5.3.1 Frequency Check_ -With Oscilloscope check PWM frequency is _246 KHz_     
-_5.3.2 Temperature of Coil Driving Transistor_ - Not to exceed Tj value in document 2.3(datasheet)  _150 Deg. C_    
-_5.3.3 Temperature of enclosure surface - Not to exceed _35 Deg. C_ as per Req. 2.5.2 in PDS
-_5.3.4 Reed Switch - Verify MCU reads state of the reed switch_
+- _5.3.1 Frequency Check_ -With Oscilloscope check PWM frequency is _246 KHz_     
+- _5.3.2 Temperature of Coil Driving Transistor_ - Not to exceed Tj value in document 2.3(datasheet)  _150 Deg. C_    
+- _5.3.3 Temperature of enclosure surface - Not to exceed _35 Deg. C_ as per Req. 2.5.2 in PDS
+- _5.3.4 Reed Switch - Verify MCU reads state of the reed switch_
 
 
   
