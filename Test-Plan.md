@@ -9,7 +9,7 @@ Required equipment to perform the tests is listed in section 4. The tests themse
 
 
 **2.0 Design Documentation**     
-_2.1_  [ProductDesignSpecifications](https://github.com/tjgilbert/ece411/blob/master/Docs/Assignment%20Docs/ece411_PDS.pdf)       
+_2.1_  [Product Design Specifications](https://github.com/tjgilbert/ece411/blob/master/Docs/Assignment%20Docs/ece411_PDS.pdf)       
 _2.2_  [USB Power Spec - _From a Texas Instruments Application Note on USB Power_]          (http://www.ti.com/lit/an/slyt118/slyt118.pdf)    
 _2.3_  [Coil Driving MOSFET Datasheet](https://github.com/tjgilbert/ece411/blob/master/Docs/Datasheets/RFD16N05LSM.pdf)   
 
@@ -95,8 +95,8 @@ _7.1 Compatible with iPhone_ Apple specific 2.1 V  USB data-pin bias._
 
 
 **8.0 Parametric Tests**<br />
-_8.1 Power transfer test_ Test that the receiver will output USB spec power as driven from the transmitter coil into a 10 Ohm resistive load._   
-_8.2 
+_8.1 Power transfer test_ Test that the receiver will output USB spec power as driven from the transmitter coil into a 10 Ohm resistive load. Measure voltage at the resistor, square it and divide by 10 to calculate power._   
+
 
 
 **9.0 Functional Tests**<br />
