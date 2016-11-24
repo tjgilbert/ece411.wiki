@@ -1,4 +1,8 @@
-## HW No. 6 - Test Plan 
+# HW No. 6 - Test Plan 
+## Jeff Brown  Kati Dahn <br\>
+## Tyler Gilbert  Jann Messer 
+
+
 
 
 **1.0 - Introduction** <br />
@@ -49,7 +53,7 @@ _4.2 - Required Equipment_
 
 
 _4.2.2 Voltmeter Recommended Feature_
- * Benchtop with at least +/- 10V range   
+ * Bench-top with at least +/- 10V range   
 
 
 _4.2.3 Signal Generator_
@@ -71,7 +75,7 @@ _4.4.1 - Test Preperation_
 **5.0 Unit Tests (Subsystems)**<br />
 *Power Supply Module*    
 * _5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V     
-* _5.1.2 5V Power Supply Test_ - Check that the voltage regulator is outputting 5V to the microcontroller    
+* _5.1.2 5V Power Supply Test_ - Check that the voltage regulator is outputting 5V to the MCU    
 
 
 *Receiver Module*     
