@@ -26,7 +26,7 @@ _4.2.3 Signal Generator_
 **5.0 Unit Tests (Subsystems)**<br />
 *Power Supply Module*    
 _5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V
-_5.1.2 5V Power Supply Test - Check that the voltage regulator is outputting 5V to the microcontroller
+_5.1.2 5V Power Supply Test_ - Check that the voltage regulator is outputting 5V to the microcontroller
 
 *Receiver Module*     
 _5.2.1 Voltage Output Test_ - Check voltage after rectifier for USB spec value _4.5 - 5 V_      
@@ -38,7 +38,7 @@ _5.3.3 Reed Switch - Verify MCU reads state of the reed switch_
 
   
 **6.0 Integration Test**<br />
-_6.0.1 Test 
+6.0.1 Test 
 
 
 **7.0 Acceptance Tests**<br />
