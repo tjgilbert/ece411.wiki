@@ -34,13 +34,13 @@ A unit load is defined as 100 mA in USB 2.0, and 150 mA in USB 3.0. A device may
 
 
 _3.3 - Computational Methods_    
-	_For test 5.2.2 as this is a current test but we measure voltage we can simply divide the measured voltage by the load resistor - I = V/R_      
+For test 5.2.2 as this is a current test but we measure voltage we can simply divide the measured voltage by the load resistor: I = V/R .       
 
 
 
 
 **4.0 - Test Preparation and Required Equipment** <br />
-_4.1 - Test Forms_ <br />
+_4.1 - Test Forms (to be found below Section 9)_ <br />
 _4.2 - Required Equipment_   
 * _4.2.1 Oscilloscope - with the following specs:_   
  * At least 500 KHz Bandwidth   
@@ -85,60 +85,43 @@ _4.4.1 - Test Preperation_
 - _5.3.3 Temperature of enclosure surface - Not to exceed _35 Deg. C_ as per Req. 2.5.2 in PDS
 - _5.3.4 Reed Switch - Verify MCU reads state of the reed switch_
 
-
-  
 **6.0 Integration Test**<br />
 _6.1 Receiver module pursuant with tests 5.2.1 and 5.2.2 while excited by transmitter module_
    
-
-
-
-
 **7.0 Acceptance Tests**<br />
 _7.1 Compatible with iPhone_ Apple specific 2.1 V  USB data-pin bias._ 
-
 
 **8.0 Parametric Tests**<br />
 _8.1 Power transfer test_ Test that the receiver will output USB 2.0 spec power as driven from the transmitter coil into a 10Ω resistive load._  
 
 
-**9.0 Functional Tests**<br />
-_9.1 DC output Bias test_ Test output voltage levels of complete device for USB 2.0 compliance._
-_9.2 Basic functionality Test_ Test that phones will indicate they are charging when set up with device. As per Req. 1.1 in PDS
-_9.3 Idle Test_ Device current draw diminishes when connected unit is full_ 
-_9.4 Sleep Test_ Test that indicator lights illuminate when device current draw diminishes. As per Req. 14.4 in PDS
-_9.5 Charging Indicating test_ Test that the indicator lights illuminate when a device is placed on the charging pad. As per Req. 14.3 in PDS
-
-
-
+**9.0 Functional Tests**     
+_9.1 DC output Bias test_ Test output voltage levels of complete device for USB 2.0 compliance._     
+_9.2 Basic functionality Test_ Test that phones will indicate they are charging when set up with device. As per Req. 1.1 in PDS     
+_9.3 Idle Test_ Device current draw diminishes when connected unit is full_      
+_9.4 Sleep Test_ Test that indicator lights illuminate when device current draw diminishes. As per Req. 14.4 in PDS    
+_9.5 Charging Indicating test_ Test that the indicator lights illuminate when a device is placed on the charging pad. As per Req. 14.3 in PDS    
 
 **Test Case 5.2.1**<br />
 
-
-![](https://github.com/tjgilbert/ece411/blob/master/TestCaseRxOutput.JPG)
-
+![](https://github.com/tjgilbert/ece411/blob/master/TestCaseRxOutput.JPG)<br \>
 
 **Test Case 5.3.1** <br \>
 
 
-![](https://github.com/tjgilbert/ece411/blob/master/TestCaseMCUpwm.png)
+![](https://github.com/tjgilbert/ece411/blob/master/TestCaseMCUpwm.png)<br \>
 
 
 **Test Case 5.3.2**<br \>
 
 
-![](https://github.com/tjgilbert/ece411/blob/master/TestCaseTemperatureTransistors.png)
+![](https://github.com/tjgilbert/ece411/blob/master/TestCaseTemperatureTransistors.png)<br \>
 **Test Case 5.3.3**<br \>
 
 
-![](https://github.com/tjgilbert/ece411/blob/master/TestCaseTemperatureEnclosure.png)
-
-
-
+![](https://github.com/tjgilbert/ece411/blob/master/TestCaseTemperatureEnclosure.png)<br \>
 
 **Test Case 5.3.4** <br \>
-
-
 ![](https://github.com/tjgilbert/ece411/blob/master/TestCaseMCUswitch.png)
 
 
