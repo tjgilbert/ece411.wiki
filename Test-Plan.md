@@ -30,7 +30,7 @@ _5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power 
 _5.1.2 5V Power Supply Test_ - Check that the voltage regulator is outputting 5V to the microcontroller
 
 *Receiver Module*     
-_5.2.1 Voltage Output Test_ - Check voltage after rectifier for USB spec value _4.5 - 5 V_      
+_5.2.1 Voltage/Current Output Test_ - Check voltage/current after rectifier for USB spec value _4.5 - 5 V_ and 40% or greater current transfer     
 
 *Transmitter Module*      
 _5.3.1 Frequency Check_ -With Oscilloscope check PWM frequency is _246 KHz_     
