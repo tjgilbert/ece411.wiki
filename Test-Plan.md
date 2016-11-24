@@ -39,7 +39,8 @@ _5.3.3 Reed Switch - Verify MCU reads state of the reed switch_
 
   
 **6.0 Integration Test**<br />
-_6.0.1 Power transfer test_ Test that the receiver will output USB spec power as driven from the transmitter coil into a 10Ω resistive load.
+6.0.1 Test 
+
 
 **7.0 Acceptance Tests**<br />
 
