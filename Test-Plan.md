@@ -105,6 +105,8 @@ _9.3 Idle Test_ Device current draw diminishes when connected unit is full_
 _9.4 Sleep Test_ Test that indicator lights illuminate when device current draw diminishes. As per Req. 14.4 in PDS    
 _9.5 Charging Indicating test_ Test that the indicator lights illuminate when a device is placed on the charging pad. As per Req. 14.3 in PDS    
 
+**Appendix**<br />
+
 **Test Case 5.2.1**<br />
 
 ![](https://github.com/tjgilbert/ece411/blob/master/TestCaseRxOutput.JPG)<br \>
