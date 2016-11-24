@@ -1,5 +1,6 @@
-**1.0 - Introduction**
-
+**1.0 - Introduction** <br />
+_1.0 This Document_   
+_1.1 Two Detailed test cases_   
 
 
 **3.0 - Overview** <br />
@@ -23,4 +24,11 @@ Oscilloscope - _with the following specs:_
 * Benchtop with at least +/- 10V range   
 
 **5.0 Unit Tests (Subsystems)**<br />
-_5.1 Power Supply Voltage Test_
+1Power Supply Unit1
+_5.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V
+
+
+
+
+
+
