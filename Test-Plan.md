@@ -95,7 +95,7 @@ _7.1 Compatible with iPhone_ Apple specific 2.1 V  USB data-pin bias._
 
 
 **8.0 Parametric Tests**<br />
-_8.1 Power transfer test_ Test that the receiver will output USB spec power as driven from the transmitter coil into a 10 Ohm resistive load. Measure voltage at the resistor, square it and divide by 10 to calculate power._   
+_8.1 Power transfer test_ Test that the receiver will output USB spec power as driven from the transmitter coil into a 10 Ohm resistive load. Measure voltage at the resistor, square it and divide by 10 to calculate power.   
 
 
 
