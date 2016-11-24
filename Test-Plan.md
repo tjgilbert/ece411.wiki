@@ -1,6 +1,6 @@
 ![TITLE](https://github.com/tjgilbert/ece411/blob/master/HW6TitlePage.JPG)
 
-
+![](https://github.com/tjgilbert/ece411/blob/master/ToCHW6.jpg)
 
 
 
