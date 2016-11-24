@@ -70,13 +70,13 @@ _4.4.1 - Test Preperation_
 
 **5.0 Unit Tests (Subsystems)**<br />
 *Power Supply Module*    
-_5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V     
-_5.1.2 5V Power Supply Test_ - Check that the voltage regulator is outputting 5V to the microcontroller    
+* _5.1.1 Power Supply Voltage Test_ - Check that voltage of the "Wall Wart" power supply is 12 V     
+* _5.1.2 5V Power Supply Test_ - Check that the voltage regulator is outputting 5V to the microcontroller    
 
 
 *Receiver Module*     
-_5.2.1 Voltage Output Test_ - Check voltage after rectifier for USB 2.0 spec value _4.75 - 5.25 V_ as per Req. 2.1 in PDS
-_5.2.2 Current Output Test_ - Check voltage after rectifier with 10Ω resistive load and divide by 10 to get current.With 5v current should read 500 mA as per Req. 2.1 in PDS      
+* _5.2.1 Voltage Output Test_ - Check voltage after rectifier for USB 2.0 spec value _4.75 - 5.25 V_ as per Req. 2.1 in PDS
+* _5.2.2 Current Output Test_ - Check voltage after rectifier with 10Ω resistive load and divide by 10 to get current.With 5v current should read 500 mA as per Req. 2.1 in PDS      
 
 
 *Transmitter Module*      
